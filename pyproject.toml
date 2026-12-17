@@ -1,0 +1,16 @@
+[project]
+name = "duck-rl"
+version = "0.1.0"
+description = "Learning RL on the road to the Microduck"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "gymnasium[mujoco,classic-control]>=1.1",
+    "torch>=2.4",
+    "numpy>=1.26",
+    "imageio>=2.34",
+    "imageio-ffmpeg>=0.5",
+    "matplotlib>=3.8",
+]
+
+[tool.uv]
+package = false

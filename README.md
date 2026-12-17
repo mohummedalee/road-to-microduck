@@ -1,4 +1,4 @@
-# duck-rl
+# RL Road to Microduck
 
 Six months of RL on the way to a Microduck. The plan lives in the
 [plan doc](https://claude.ai/artifact/M7jPNStw2dGAZKZfDRuFg1); this folder is where it happens.
@@ -15,5 +15,4 @@ cd month1_ppo && cat README.md
 | `month3_style/` | 3: motion imitation | later |
 | `month4_duck/` | 4: Microduck in sim | later |
 
-`NOTEBOOK.md` is the lab notebook. Use it.
-# road-to-microduck
+`NOTEBOOK.md` is the lab notebook.
